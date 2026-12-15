@@ -4,6 +4,8 @@
 
 | 研究問題 | 入口 |
 | --- | --- |
+| 孫俊涵提出的供需機制解決了什麼？ | [SADL 原理與數據](RESEARCH-LOG.md#供需損失與表徵崩塌) |
+| 哪個小模型能看目標畫面直接產生動作？ | [INTACT 與實機按鈴](ARCHITECTURES.md#intact) |
 | 哪些小模型可用現成權重，從畫面規劃動作？ | [LeWorldModel 與長程規劃](ARCHITECTURES.md#leworldmodel) |
 | 哪些架構能直接輸出動作？ | [架構比較](ARCHITECTURES.md) |
 | 模型學什麼，如何避免所有輸入得到相同特徵？ | [預測原理](RESEARCH-LOG.md#預測原理) |
